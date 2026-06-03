@@ -1,7 +1,7 @@
 {
-  "minVersionCode": 1,
-  "latestVersionCode": 1,
-  "forceUpdate": false,
+  "minVersionCode": 2,
+  "latestVersionCode": 2,
+  "forceUpdate": true,
   "updateUrl": "https://github.com/bycakmaktas/rsngl-switch-management/releases/latest",
   "title": "Güncelleme gerekli",
   "message": "Programı kullanmaya devam etmek için yeni sürüme güncelleyin."
